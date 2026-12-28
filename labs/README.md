@@ -14,3 +14,7 @@ Writeups from deliberately vulnerable platforms and training environments. Each 
 ## Hack The Box
 
 - [Orion — partially reconstructed lab journal](hack-the-box/orion/README.md)
+
+## FIAP Pós Tech Cyber Range
+
+- [Buffer Overflow Clássico — relato de aprendizado sem spoilers (Português)](fiap/buffer-overflow-classico/README.md): concepts, lessons learned, and a banner-only POP3 diagnostic.
